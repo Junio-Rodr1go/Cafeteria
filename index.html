@@ -1,0 +1,132 @@
+<!-- Cliente: Café & Aroma
+Tipo de projeto: Desenvolvimento de site institucional
+Prazo final: 7 dias
+Prévia do layout: até amanhã
+---
+1. Objetivo do site
+Criar um site responsivo, moderno e aconchegante para apresentar a cafeteria Café & Aroma, exibindo seu cardápio, história e formas de contato.
+---
+2. Estrutura das páginas/seções
+Cabeçalho (header)
+Logotipo ou nome “Café & Aroma”
+Menu fixo com links para: Início, Cardápio, Sobre nós e Contato
+Seção inicial (hero)
+Carrossel automático com imagens de café
+Título chamativo (“O aroma que desperta seu dia”)
+Botão “Ver Cardápio”
+Cardápio
+Grade com 6 produtos no mínimo
+Cada produto com imagem, nome e breve descrição
+Sobre nós
+Texto curto sobre a história e valores da cafeteria
+Foto ou ilustração que combine
+Contato
+Formulário com campos: Nome, E-mail, Mensagem e botão de envio
+Mensagens de erro em caso de campos vazios (JS)
+Rodapé
+Links para redes sociais (Facebook, Instagram, WhatsApp)
+Endereço e telefone
+---
+3. Requisitos de Design
+Cores: Tons quentes (marrom, bege, creme)
+Tipografia: Fontes elegantes e legíveis (ex: “Playfair Display” para títulos, “Open Sans” para texto)
+Layout: Clean, moderno e acolhedor
+Responsividade: Funcionamento perfeito em celular, tablet e desktop
+---
+4. Funcionalidades JavaScript
+Scroll suave ao clicar no menu
+Carrossel de imagens automático na seção hero
+Validação do formulário de contato
+(Extra opcional) Animações sutis de entrada dos elementos ao rolar a página -->
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café & Aroma</title>
+</head>
+
+<body>
+
+    <header class="layout">
+        <span id="sentence">
+            <h1>O AROMA QUE DESPERTA SEU DIA</h1>
+        </span>
+        <span>
+            <nav>
+                <a href="index.html"><img id="logo" src="Logo.png" alt="logo"></a>
+                <a href="pags/Menu.html">MENU</a>
+                <a href="pags/AboutUs.html">SOBRE NÓS</a>
+                <a href="pags/Contact.html">CONTATO</a>
+
+                <a target="_blank" href="https://www.google.com.br/maps/place/Etec+de+Ara%C3%A7atuba/@-21.1816654,-50.4500827,19.75z/data=!4m6!3m5!1s0x9496441520689f87:0xd8029166ba1e8e36!8m2!3d-21.1816369!4d-50.4503561!16s%2Fg%2F1tgcz4g_?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" id="find-us">
+                    <img src="imgs/icons/localisation.png">
+                    Localização
+                </a>
+                
+            </nav>
+        </span>
+    </header>
+
+
+    <main data-aos="fade-up" data-aos-duration="500" id="introduction">
+        <span>
+            <h1>Café &</h1>
+            <h1>Aroma</h1>
+            <a href="pags/Menu.html">
+                MENU
+            </a>
+        </span>
+    </main>
+
+    <section id="carrossel" data-aos="fade-up" data-aos-duration="500">
+        <span>
+            <img class="blur" src="imgs/carrossel/caféCarrossel.webp">
+            <img class="blur" src="imgs/carrossel/muitoBom.webp">
+            <img class="main" src="imgs/carrossel/carrossel.png">
+            <img class="blur" src="imgs/carrossel/carrosselNew.jpeg">
+            <img class="blur" src="imgs/carrossel/cadeliCarrossel.webp">
+        </span>
+    </section>
+
+    <section data-aos="zoom-in" class="aboutUs">
+        <span>
+
+            <div>
+                <h2>SOBRE NÓS</h2>
+                <p>Oferecer café de alta qualidade em um ambiente acolhedor,
+                    criando momentos únicos de sabor e conexão entre pessoas.</p>
+                <a href="pags/AboutUs.html">
+                    <button>Ver mais</button>
+                </a>
+            </div>
+
+            <img src="imgs/aboutUs/aboutUs (1).png" alt="">
+        </span>
+    </section>
+
+    <footer>
+        <div>
+            <img src="imgs/icons/facebook.png" alt="">
+            <img id="insta" src="imgs/icons/instagram.svg" alt="">
+            <img src="imgs/icons/linkedin.png" alt="">
+        </div>
+
+        <p>
+            &copy; WebSite desenvolvido por Júnio Rodrigo
+        </p>
+    </footer>
+</body>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+    AOS.init()
+</script>
+<link rel="stylesheet" href="style.css">
+
+</html>
